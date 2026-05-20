@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Manager Barber",
+    "slug": "manager-barber-client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "scheme": "managerbarberclient",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.masartes.managerbarber.client",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0E1A",
+        "foregroundImage": "./assets/images/logo.png"
+      },
+      "permissions": [
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS"
+      ],
+      "softwareKeyboardLayoutMode": "resize",
+      "predictiveBackGestureEnabled": false
+    },
+    "ios": {
+      "bundleIdentifier": "com.masartes.managerbarber.client",
+      "icon": "./assets/images/logo.png",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Se necesita acceso al micrófono para el asistente de voz IA"
+      }
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0A0E1A",
+          "android": {
+            "image": "./assets/images/logo.png",
+            "imageWidth": 120
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/logo.png",
+          "color": "#D4A853"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
